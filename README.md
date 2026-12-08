@@ -4,6 +4,6 @@
 
 # The Daily Solana Research Formula
 
-SOL DAILY: 1) Pull price, volume, top DEX pairs + funding. 2) Scan new Solana listings on DexScreener, flag liq <$100k. 3) Check X + project docs for catalysts. 4) Score 0-10: momentum, liq, narrative. 5) Alert only score >=7 with entry, invalidation, size. 6) Log outcome next morning; drop rules that lose 3 days straight.
+> SOL RESEARCH, 07:00 UTC: 1) Birdeye price+volume, Helius on-chain flows, DexScreener new listings — flag liq <$100k. 2) X + docs for catalysts; ignore posts with no source link. 3) Score 0-10: momentum, liq, narrative; alert Telegram only >=7 with entry, invalidation, size. 4) Same token twice in 24h? One alert, then mute 6h. 5) API fails twice → retry with backoff, then page me and stop — never trade on stale data. 6) Next morning log outcome; kill any rule losing 3 days straight.
 
-A daily Solana research routine for the make.fun bounty: scan, score, alert only on the strongest setups, and keep a log that kills losing rules.
+Entry for the make.fun bounty "The Daily Solana Research Formula" (u-cukimbekk-the-daily-solana-research-formula-6210d10f).
